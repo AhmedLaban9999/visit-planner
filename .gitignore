@@ -1,0 +1,12 @@
+node_modules/
+*.pyt.xml
+GpMessages/
+Index/
+ImportLog/
+*.aprx
+*.aprx.bak
+*.gdb/
+Workspace.atbx
+VisitPlan_*/
+VisitPlanner_Log.csv
+_dashboard_deploy/

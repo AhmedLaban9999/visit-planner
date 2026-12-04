@@ -1,0 +1,6 @@
+{
+  "name": "visit-planner-web",
+  "private": true,
+  "description": "Local wrangler used by the ArcGIS Pro Visit Planner tool to publish branch dashboards",
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
